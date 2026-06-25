@@ -1,10 +1,10 @@
 
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker,declarative_base
-
+import os 
 #for model we use base and for session we are using sessionmaker 
 
-db_url="mysql+pymysql://root:system@localhost:3306/fastapi" 
+db_url= os.getenv("DATABASE_URL")
 
 engine=create_engine(db_url)
 
