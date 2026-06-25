@@ -132,17 +132,6 @@ def delete_by_id_service(id:int,db:Session):
 
 
 
-# mysql> select * from user;
-# +----+-------+-------------------+------+--------------------------------------------------------------+
-# | id | name  | email             | age  | password                                                     |
-# +----+-------+-------------------+------+--------------------------------------------------------------+
-# |  1 | navin | navin@example.com |   37 | $2b$12$wBEAvbW17k9O/9FGceP34e8k1DZznDeH8zDQZZS.MVa1X0GEpGXpu |
-# |  2 | vin   | vin@example.com   |   24 | $2b$12$uONebErUlFizAEq82eQsT.uJlZrp21rdPRwVDPYmRMV9JV0rjGelW |
-# +----+-------+-------------------+------+--------------------------------------------------------------+
-
-#password:teluskovin id=1
-#password:Simplevin  id=2
-
 
 
 
